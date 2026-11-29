@@ -40,11 +40,9 @@ A portfolio visitor (or the owner) who wants a quick scratch list of release lin
 ## Live URL and deploy state
 
 - Live: https://changelog.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-changelog-frontend` is deployed only by CLI. Last production deploy:
-  2026-10-08, CLI, commit e253bf4 (Next 16.3.8). The CVE patch (Next 16.4.2) was not deployed before Vercel's daily
-  deployment quota ran out on 2026-10-23; the coordinator deploys the latest green `main` after the quota resets.
-  Its Git link names the old repository `bookchaowalit/bookchaowalit-changelog-frontend`, so a push to `main` does
-  not deploy until the owner reconnects Vercel Git to `bookchaowalit-website/devtools-changelog-web` (owner action D9).
+- The Vercel project `bookchaowalit-changelog-frontend` is Git-linked to this repository with production branch
+  `main`, so a push to `main` starts a production deploy (production updates once the build succeeds) (verified 2026-11-28 via the Vercel API). On that date production was main HEAD
+  8629852, deployed via Vercel Git. CI and the Vercel deploy run separately.
 - `NEXT_PUBLIC_SENTRY_DSN` is set on the Vercel project (Sentry project `devtools-changelog-web`, org `personal-yu0`).
 
 ## Boundaries

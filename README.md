@@ -4,7 +4,7 @@ A browser-local release-notes list: two seed lines (0.2.0, 0.1.0), search by tit
 (title, details, Draft or Released) and delete one. Lines stay in this browser (localStorage). There is no feed from
 the portfolio repositories.
 
-Live: https://changelog.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://changelog.bookchaowalit.com (deployed by Vercel Git on push to `main`, see `PRODUCT.md`).
 
 ## What it does not do
 

@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
+import { socialCard } from "../lib/social-card";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+
+const SOCIAL_CARD = socialCard("https://changelog.bookchaowalit.com");
 
 export const metadata: Metadata = {
   title: "Changelog | Bookchaowalit",
@@ -12,12 +15,8 @@ export const metadata: Metadata = {
   creator: "Bookchaowalit",
   metadataBase: new URL("https://changelog.bookchaowalit.com"),
   alternates: { canonical: "/" },
-  openGraph: {
-    type: "website",
-    title: "Changelog | Bookchaowalit",
-    description: "A small release-notes list kept in your browser.",
-    siteName: "Bookchaowalit",
-  },
+  openGraph: { type: "website", url: "/", title: "Changelog | Bookchaowalit", description: "A small release-notes list kept in your browser.", siteName: "Bookchaowalit", ...SOCIAL_CARD.openGraph },
+  twitter: SOCIAL_CARD.twitter,
   robots: { index: true, follow: true },
 };
 
